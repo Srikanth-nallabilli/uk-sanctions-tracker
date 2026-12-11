@@ -1386,3 +1386,6 @@ run_date,change_type,unique_id,primary_name,designation_type,regime,fields_chang
 2026-12-10,Added,59212,"MARMOLEJO CARMONA, Edgar Eduardo",Individual,ILLICIT-DRUGS-EO14059; SDGT,,
 2026-12-10,Added,59213,"RIVERA NAVARRO, Nicolas",Individual,ILLICIT-DRUGS-EO14059; SDGT,,
 2026-12-10,Amended,35939,"FLORES MENDOZA, Severo",Individual,ILLICIT-DRUGS-EO14059; SDGT,Regime; Other information,Regime: 'ILLICIT-DRUGS-EO14059' to 'ILLICIT-DRUGS-EO14059; SDGT' | Other information text changed
+2026-12-11,Added,59360,"AL-AWLAKI, Sa'ad bin Atef",Individual,SDGT,,
+2026-12-11,Added,59361,"AL-QOSI, Ibrahim Ahmed Mahmoud",Individual,SDGT,,
+2026-12-11,Amended,49967,"NABAGALA, Hamidah",Individual,SDGT,Date of birth; Other information,Date of birth: '09 Mar 1996' to '23 Feb 1989' | Other information text changed
