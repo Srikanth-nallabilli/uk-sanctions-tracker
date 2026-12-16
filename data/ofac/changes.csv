@@ -1389,3 +1389,11 @@ run_date,change_type,unique_id,primary_name,designation_type,regime,fields_chang
 2026-12-11,Added,59360,"AL-AWLAKI, Sa'ad bin Atef",Individual,SDGT,,
 2026-12-11,Added,59361,"AL-QOSI, Ibrahim Ahmed Mahmoud",Individual,SDGT,,
 2026-12-11,Amended,49967,"NABAGALA, Hamidah",Individual,SDGT,Date of birth; Other information,Date of birth: '09 Mar 1996' to '23 Feb 1989' | Other information text changed
+2026-12-16,Added,59321,"LEAP SOMNANG SECURITY CO., LTD.",Entity,CYBER4,,
+2026-12-16,Added,59323,"SOPHAT, Ban",Individual,CYBER4,,
+2026-12-16,Added,59327,"KIMLEAP, Phat",Individual,CYBER4,,
+2026-12-16,Added,59331,"SECURITY RESPONSE CAMBODIA CO., LTD.",Entity,CYBER4,,
+2026-12-16,Added,59336,"BEST CAMBODIA SECURITY SERVICE CO., LTD.",Entity,CYBER4,,
+2026-12-16,Added,59362,"ZD SECURITY CO., LTD.",Entity,CYBER4,,
+2026-12-16,Added,59363,"DARA SECURITY SERVICE CO., LTD.",Entity,CYBER4,,
+2026-12-16,Added,59396,LAOS MOBILE COMMUNICATIONS SOLE CO LTD,Entity,CYBER4,,
